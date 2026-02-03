@@ -1,5 +1,5 @@
 def simpleSub(a,b):
-    result = a - b
+    result = b - a
     return result
 
 if __name__ == '__main__':
