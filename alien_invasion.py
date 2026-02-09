@@ -39,7 +39,9 @@ class AlienInvasion:
              self._check_events()
              self.ship.update()
              self._update_bullets()
+             self._update_aliens()
              self._update_screen()
+
 
      def _check_events(self):
          """Respond to keypresses and mouse events."""
@@ -87,6 +89,10 @@ class AlienInvasion:
              if bullet.rect.bottom <= 0:
                  self.bullets.remove(bullet)
          # print(len(self.bullets))
+
+     def _update_aliens(self):
+         """Update the position of all aliens in the fleet."""
+         self.aliens.update()
 
      def _create_fleet(self):
          """Create the fleet of aliens."""
